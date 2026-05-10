@@ -1,0 +1,6 @@
+## Ignorowane przez dotnet / build
+bin/
+obj/
+.vs/
+*.user
+*.suo
